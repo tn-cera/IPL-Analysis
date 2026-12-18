@@ -1,0 +1,10 @@
+Data Detective Challenge: Round 1 🔍🏏
+
+Hi everyone! Time for our first activity, and it's a fun one. You get real IPL data from 2008 to 2024, over 2.6 lakh balls, and your job is to find the story in it.
+
+Use Python, SQL or both to answer:
+1. Which 5 teams have won the most matches overall? Give the wins for each.
+2. What percentage of toss winners also won the match?
+3. Who are the top 3 wicket-takers in this data? Give the wickets for each.
+4. Which 3 batters have scored the most runs in IPL finals? (you'll need both files)
+5. One interesting insight of your own. Surprise me!
